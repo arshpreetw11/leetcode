@@ -352,6 +352,7 @@
 | [2603-collect-coins-in-a-tree](https://github.com/arshpreetw11/leetcode/tree/master/2603-collect-coins-in-a-tree) |
 | [2679-sum-in-a-matrix](https://github.com/arshpreetw11/leetcode/tree/master/2679-sum-in-a-matrix) |
 | [2740-find-the-value-of-the-partition](https://github.com/arshpreetw11/leetcode/tree/master/2740-find-the-value-of-the-partition) |
+| [2746-decremental-string-concatenation](https://github.com/arshpreetw11/leetcode/tree/master/2746-decremental-string-concatenation) |
 | [2747-count-zero-request-servers](https://github.com/arshpreetw11/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2765-longest-alternating-subarray](https://github.com/arshpreetw11/leetcode/tree/master/2765-longest-alternating-subarray) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/arshpreetw11/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -655,6 +656,7 @@
 | [2420-find-all-good-indices](https://github.com/arshpreetw11/leetcode/tree/master/2420-find-all-good-indices) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/arshpreetw11/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/arshpreetw11/leetcode/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
+| [2746-decremental-string-concatenation](https://github.com/arshpreetw11/leetcode/tree/master/2746-decremental-string-concatenation) |
 | [2830-maximize-the-profit-as-the-salesman](https://github.com/arshpreetw11/leetcode/tree/master/2830-maximize-the-profit-as-the-salesman) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/arshpreetw11/leetcode/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2901-longest-unequal-adjacent-groups-subsequence-ii](https://github.com/arshpreetw11/leetcode/tree/master/2901-longest-unequal-adjacent-groups-subsequence-ii) |
@@ -1002,6 +1004,7 @@
 | [2506-count-pairs-of-similar-strings](https://github.com/arshpreetw11/leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 | [2512-reward-top-k-students](https://github.com/arshpreetw11/leetcode/tree/master/2512-reward-top-k-students) |
 | [2712-minimum-cost-to-make-all-characters-equal](https://github.com/arshpreetw11/leetcode/tree/master/2712-minimum-cost-to-make-all-characters-equal) |
+| [2746-decremental-string-concatenation](https://github.com/arshpreetw11/leetcode/tree/master/2746-decremental-string-concatenation) |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/arshpreetw11/leetcode/tree/master/2844-minimum-operations-to-make-a-special-number) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/arshpreetw11/leetcode/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2901-longest-unequal-adjacent-groups-subsequence-ii](https://github.com/arshpreetw11/leetcode/tree/master/2901-longest-unequal-adjacent-groups-subsequence-ii) |
