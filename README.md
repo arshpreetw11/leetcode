@@ -672,6 +672,7 @@
 | [3259-maximum-energy-boost-from-two-drinks](https://github.com/arshpreetw11/leetcode/tree/master/3259-maximum-energy-boost-from-two-drinks) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/arshpreetw11/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3317-find-the-number-of-possible-ways-for-an-event](https://github.com/arshpreetw11/leetcode/tree/master/3317-find-the-number-of-possible-ways-for-an-event) |
+| [3320-count-the-number-of-winning-sequences](https://github.com/arshpreetw11/leetcode/tree/master/3320-count-the-number-of-winning-sequences) |
 | [3333-find-the-original-typed-string-ii](https://github.com/arshpreetw11/leetcode/tree/master/3333-find-the-original-typed-string-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/arshpreetw11/leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/arshpreetw11/leetcode/tree/master/3524-find-x-value-of-array-i) |
@@ -1025,6 +1026,7 @@
 | [3138-minimum-length-of-anagram-concatenation](https://github.com/arshpreetw11/leetcode/tree/master/3138-minimum-length-of-anagram-concatenation) |
 | [3143-maximum-points-inside-the-square](https://github.com/arshpreetw11/leetcode/tree/master/3143-maximum-points-inside-the-square) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/arshpreetw11/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3320-count-the-number-of-winning-sequences](https://github.com/arshpreetw11/leetcode/tree/master/3320-count-the-number-of-winning-sequences) |
 | [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/arshpreetw11/leetcode/tree/master/3324-find-the-sequence-of-strings-appeared-on-the-screen) |
 | [3330-find-the-original-typed-string-i](https://github.com/arshpreetw11/leetcode/tree/master/3330-find-the-original-typed-string-i) |
 | [3333-find-the-original-typed-string-ii](https://github.com/arshpreetw11/leetcode/tree/master/3333-find-the-original-typed-string-ii) |
