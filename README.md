@@ -1770,6 +1770,7 @@
 | [0278-first-bad-version](https://github.com/arshpreetw11/leetcode/tree/master/0278-first-bad-version) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/arshpreetw11/leetcode/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/arshpreetw11/leetcode/tree/master/0327-count-of-range-sum) |
+| [0374-guess-number-higher-or-lower](https://github.com/arshpreetw11/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/arshpreetw11/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0400-nth-digit](https://github.com/arshpreetw11/leetcode/tree/master/0400-nth-digit) |
 | [0410-split-array-largest-sum](https://github.com/arshpreetw11/leetcode/tree/master/0410-split-array-largest-sum) |
@@ -2502,6 +2503,7 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/arshpreetw11/leetcode/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/arshpreetw11/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [1095-find-in-mountain-array](https://github.com/arshpreetw11/leetcode/tree/master/1095-find-in-mountain-array) |
 ## Sweep Line
 |  |
